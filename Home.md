@@ -5,7 +5,7 @@ Bienvenido a la documentación de mi proceso de aprendizaje en el desarrollo de 
 ## 📌 Estructura del Proyecto
 Este repositorio y su Wiki están organizados por módulos:
 
-* **[[Módulo 1: Introducción y Ecosistema Android|Modulo-1---Ecosistema-Android]]**
+* **[[Módulo 1: Introducción y Ecosistema Android|Modulo-1-%E2%80%90-Ecosistema-Android]]**
 * **Módulo 2:** (Próximamente)
 * **Módulo 3:** (Próximamente)
 
