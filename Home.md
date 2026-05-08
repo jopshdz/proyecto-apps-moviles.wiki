@@ -1,6 +1,6 @@
 # Desarrollo de Apps Móviles (COM-437ES-AV01)
 
-Bienvenido a la documentación de mi proceso de aprendizaje en el desarrollo de aplicaciones para el ecosistema Android. En este espacio se detallarán los conceptos teóricos, las configuraciones técnicas y los laboratorios desarrollados durante las 8 semanas del curso.
+Bienvenido a la documentación de mi proceso de aprendizaje en el desarrollo de aplicaciones para el ecosistema Android. En este espacio se detallarán los conceptos teóricos, las configuraciones técnicas para el proyecto final durante los 8 módulos del curso.
 
 ## 📌 Estructura del Proyecto
 Este repositorio y su Wiki están organizados por módulos:
