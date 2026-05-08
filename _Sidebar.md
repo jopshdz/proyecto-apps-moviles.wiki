@@ -16,6 +16,6 @@
 
 ---
 ### 🧑‍💻 Autor
-**Joseph Salvador Hernández Osegueda** - *COM-437ES-AV01*
+**Joseph Hernández** - *COM-437ES-AV01*
 ---
 [Mi Perfil de GitHub](https://github.com/jopshdz)
