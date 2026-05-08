@@ -8,6 +8,11 @@ Este repositorio y su Wiki están organizados por módulos:
 * **[Módulo 1: Introducción y Ecosistema Android](https://github.com/jopshdz/proyecto-apps-moviles/wiki/Modulo-1-%E2%80%90-Ecosistema-Android)**
 * **Módulo 2:** (Próximamente)
 * **Módulo 3:** (Próximamente)
+* **Módulo 4:** (Próximamente)
+* **Módulo 5:** (Próximamente)
+* **Módulo 6:** (Próximamente)
+* **Módulo 7:** (Próximamente)
+* **Módulo 8:** (Próximamente)
 
 ## 🛠️ Entorno de Desarrollo
 Para los proyectos de este curso se utiliza:
