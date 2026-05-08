@@ -1,1 +1,17 @@
-Welcome to the proyecto-apps-moviles wiki!
+# Desarrollo de Apps Móviles (COM-437ES-AV01)
+
+Bienvenido a la documentación de mi proceso de aprendizaje en el desarrollo de aplicaciones para el ecosistema Android. En este espacio se detallarán los conceptos teóricos, las configuraciones técnicas y los laboratorios desarrollados durante las 8 semanas del curso.
+
+## 📌 Estructura del Proyecto
+Este repositorio y su Wiki están organizados por módulos:
+
+* **[Módulo 1: Introducción y Ecosistema Android](Modulo-1---Ecosistema-Android)**
+* **Módulo 2:** (Próximamente)
+* **Módulo 3:** (Próximamente)
+
+## 🛠️ Entorno de Desarrollo
+Para los proyectos de este curso se utiliza:
+* **IDE:** Android Studio.
+* **Lenguaje:** Kotlin / Java.
+* **Control de Versiones:** Git & GitHub.
+* **Gestor de Dependencias:** Gradle.
