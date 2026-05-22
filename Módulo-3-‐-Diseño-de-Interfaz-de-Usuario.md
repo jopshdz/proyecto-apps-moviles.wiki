@@ -35,5 +35,9 @@ Los bocetos validados en papel se trasladaron a Figma para establecer proporcion
 ## 🖼️ Galería de Wireframes del Proyecto
 
 ### Bocetos Iniciales a Mano
+<img width="500" alt="Adobe Scan 21 may 2026_1" src="https://github.com/user-attachments/assets/a715232d-0ba1-44d1-9fce-e30daa7ccad2" />
+
 
 ### Prototipo Digitalizado en Figma
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c0508268-58fd-4d36-ba51-31d2de1441e8" />
