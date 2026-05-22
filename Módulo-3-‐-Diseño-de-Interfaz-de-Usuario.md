@@ -35,7 +35,5 @@ Los bocetos validados en papel se trasladaron a Figma para establecer proporcion
 ## 🖼️ Galería de Wireframes del Proyecto
 
 ### Bocetos Iniciales a Mano
-*(Inserta aquí la fotografía de tus dibujos físicos a mano)*
 
 ### Prototipo Digitalizado en Figma
-*(Inserta aquí la captura de pantalla de tus wireframes en Figma)*
