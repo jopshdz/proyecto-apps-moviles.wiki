@@ -6,7 +6,7 @@ Bienvenido a la documentación de mi proceso de aprendizaje en el desarrollo de 
 Este repositorio y su Wiki están organizados por módulos:
 
 * **[Módulo 1: Introducción y Ecosistema Android](https://github.com/jopshdz/proyecto-apps-moviles/wiki/Modulo-1-%E2%80%90-Ecosistema-Android)**
-* **Módulo 2:** (Próximamente)
+* **[Módulo 2: Innovación y Soluciones Tecnológicas en la Nube](https://github.com/jopshdz/proyecto-apps-moviles/wiki/M%C3%B3dulo-2-%E2%80%90-Innovaci%C3%B3n-y-Soluciones-Tecnol%C3%B3gicas-en-la-Nube)**
 * **Módulo 3:** (Próximamente)
 * **Módulo 4:** (Próximamente)
 * **Módulo 5:** (Próximamente)
