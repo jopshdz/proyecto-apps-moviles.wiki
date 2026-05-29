@@ -59,13 +59,3 @@ Un diseño visual y conversacional avanzado requiere de una infraestructura digi
 
 * **Sincronización en la Nube:** La comunicación entre la Consola del Padre y el Perfil del Niño se realiza en milisegundos mediante bases de datos no relacionales en tiempo real.
 * **Disponibilidad Offline:** Si el dispositivo pierde conectividad, el motor conversacional local mantiene las interacciones básicas con Ariel y almacena el progreso de las tareas localmente, sincronizándose de forma segura una vez se restablezca la red. Esto garantiza una infraestructura digital inclusiva que funciona sin interrupciones en cualquier entorno del hogar.
-
----
-
-## 📚 Referencias Bibliográficas
-
-* Andromo. (s.f.). *Herramientas para el diseño de aplicaciones*. Recuperado de https://www.andromo.com/es/blog/tools-for-app-design/
-* Foro Económico Mundial. (2014). *Tres maneras de construir una mejor infraestructura digital*. Recuperado de https://es.weforum.org/agenda/2014/05/tres-maneras-de-construir-una-mejor-infraestructura-digital/
-* Google Codelabs. (s.f.). *Crea acciones interactivas para Asistente de Google con Interactive Canvas*. Recuperado de https://codelabs.developers.google.com/codelabs/builder-canvas?hl=es-419#0
-* Google Developers. (s.f.). *¿Qué es el diseño conversacional?* Assistant Conversation Design. Recuperado de https://developers.google.com/assistant/conversation-design/what-is-conversation-design?hl=es-419
-* Mobivery. (s.f.). *Súper guía para el diseño de apps*. Recuperado de https://mobivery.com/super-guia-para-el-diseno-de-apps/
