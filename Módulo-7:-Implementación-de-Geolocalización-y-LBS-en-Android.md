@@ -1,4 +1,4 @@
-# 📍 Módulo 6: Implementación de Geolocalización y LBS en Android
+# 📍 Módulo 7: Implementación de Geolocalización y LBS en Android
 
 Los Servicios Basados en la Localización (LBS) permiten a las aplicaciones interactuar con el entorno físico del usuario. En Android, la forma más eficiente y recomendada de obtener la ubicación es utilizando la API de **Ubicación Combinada** (*Fused Location Provider*) de los Servicios de Google Play, la cual gestiona automáticamente el uso de GPS, Wi-Fi y redes móviles para optimizar la precisión y el consumo de batería.
 
