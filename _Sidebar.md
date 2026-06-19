@@ -12,7 +12,7 @@
 * [🏗️ Módulo 5: Arquitectura de Software, Bases de datos Locales y Análisis Forense](https://github.com/jopshdz/proyecto-apps-moviles/wiki/M%C3%B3dulo-5-%E2%80%90-Arquitectura-de-Software,-Bases-de-Datos-Locales-y-An%C3%A1lisis-Forense)
  > * [📖 Wiki del Desarrollador](https://github.com/jopshdz/proyecto-apps-moviles/wiki/Wiki-del-Desarrollador)
 * [📱 Módulo 6: Integración de SMS en Aplicaciones Android](https://github.com/jopshdz/proyecto-apps-moviles/wiki/M%C3%B3dulo-6-%E2%80%90-Integraci%C3%B3n-de-SMS-en-Aplicaciones-Android)
-* ⏳ Módulo 7: (Próximamente)
+* [📍 Módulo 7: Implementación de Geolocalización y LBS en Android](https://github.com/jopshdz/proyecto-apps-moviles/wiki/M%C3%B3dulo-7:-Implementaci%C3%B3n-de-Geolocalizaci%C3%B3n-y-LBS-en-Android)](https://github.com/jopshdz/proyecto-apps-moviles/wiki/M%C3%B3dulo-7:-Implementaci%C3%B3n-de-Geolocalizaci%C3%B3n-y-LBS-en-Android)
 * ⏳ Módulo 8: (Próximamente)
 
 ---
